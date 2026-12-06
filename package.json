@@ -1,0 +1,8 @@
+{
+  "name": "ric-dataform-lifecycle-boundary-control",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node lifecycle.js"
+  }
+}
